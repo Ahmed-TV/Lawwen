@@ -1,54 +1,81 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><link rel="manifest" href="manifest.json"><link rel="icon" href="logo.png"><title>لوّن مع أحمد - مرسم أحمد عبدالعزيز</title>
-<style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ff5f9e,#ffb340 35%,#38d977 70%,#35a7ff);min-height:100vh;color:#222}header{text-align:center;padding:12px}header img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 6px 20px #0005}h1{margin:4px;font-size:44px;color:#fff;text-shadow:3px 3px 0 #7b1fa2}h2{margin:2px;font-size:30px;font-weight:900;color:#fff;text-shadow:2px 2px 0 #0008}.sub{font-weight:900;color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;padding:14px}.card{background:#fff;border-radius:24px;padding:18px;text-align:center;font-size:24px;font-weight:900;box-shadow:0 6px 16px #0004;cursor:pointer}.card .e{font-size:64px}.card small{display:block;color:#e91e63;margin-top:6px}
-.pic{background:#fff;border-radius:18px;padding:6px;cursor:pointer}.pic svg{width:100%;height:auto;display:block}
-#bar{position:sticky;top:0;background:#fff;padding:10px;display:flex;gap:8px;align-items:center;z-index:5;box-shadow:0 3px 10px #0003}.btn{border:0;border-radius:16px;padding:12px 16px;font-size:19px;font-weight:900;background:#ffca28;cursor:pointer}
-#stage{display:none;padding:10px;text-align:center}#wrap{position:relative;width:min(94vw,560px);aspect-ratio:1;margin:auto;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 8px 24px #0005}#wrap svg,#cv{position:absolute;inset:0;width:100%;height:100%}#cv{touch-action:none}
-#tools{background:#fff;border-radius:24px;margin:12px auto;padding:12px;width:min(96vw,640px)}.cols{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.c{width:42px;height:42px;border-radius:50%;border:3px solid #ddd;cursor:pointer}.c.on{border-color:#000;transform:scale(1.15)}.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+<style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 20% 0,#ff2e88,transparent 45%),radial-gradient(circle at 90% 20%,#00c2ff,transparent 45%),linear-gradient(160deg,#2b0a5e,#6a00c9 45%,#c4007a);min-height:100vh;color:#fff}
+header{text-align:center;padding:14px}header img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid #ffd60a;box-shadow:0 0 0 6px #ff2e8866,0 10px 28px #0009}
+h1{margin:6px;font-size:46px;text-shadow:3px 3px 0 #00c2ff}h2{margin:2px;font-size:31px;font-weight:900;color:#ffd60a;text-shadow:2px 2px 0 #0009}.sub{font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px;padding:14px}
+.card{border-radius:26px;padding:20px 10px;text-align:center;font-size:25px;font-weight:900;cursor:pointer;color:#fff;box-shadow:inset 0 2px 0 #fff8,0 10px 22px #0007;border:3px solid #ffffff55}
+.card .e{font-size:62px;filter:drop-shadow(0 6px 6px #0008)}.card small{display:block;background:#0006;border-radius:99px;margin:8px 18px 0;padding:3px;font-size:16px}
+.pic{border-radius:22px;padding:5px;cursor:pointer;background:linear-gradient(145deg,#ffd60a,#ff2e88,#00c2ff);box-shadow:0 8px 18px #0007}.pic svg{width:100%;display:block;border-radius:17px;background:#fff8e1}
+#bar{position:sticky;top:0;z-index:9;background:#2b0a5eee;backdrop-filter:blur(8px);padding:10px;display:flex;gap:10px;align-items:center}
+.btn{border:0;border-radius:18px;padding:12px 15px;font-size:18px;font-weight:900;color:#fff;background:linear-gradient(145deg,#ff8a00,#ff2e63);box-shadow:0 5px 0 #8e0038,0 8px 16px #0007;cursor:pointer}.btn.on{background:linear-gradient(145deg,#00e676,#00b0ff);box-shadow:0 5px 0 #00695c}
+#stage{display:none;padding:10px;text-align:center}#wrap{position:relative;width:min(94vw,560px);aspect-ratio:1;margin:auto;border-radius:28px;overflow:hidden;border:6px solid #ffd60a;box-shadow:0 14px 34px #000a;background:#fff8e1}
+#art,#lines,#cv{position:absolute;inset:0;width:100%;height:100%}#lines{pointer-events:none}#cv{touch-action:none}
+#tools{background:linear-gradient(160deg,#3d0b7a,#7b1fa2);border:3px solid #ffffff44;border-radius:28px;margin:12px auto;padding:14px;width:min(96vw,660px);box-shadow:0 12px 28px #0008}
+.cols{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}.c{width:44px;height:44px;border-radius:50%;border:3px solid #fff7;cursor:pointer;box-shadow:0 4px 10px #0008}.c.on{border-color:#ffd60a;transform:scale(1.18)}
+.row{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:12px}
 </style></head><body>
-<header><img src="logo.png" alt="Ahmed TV"><h1>🎨 لوّن مع أحمد</h1><h2>مرسم أحمد عبدالعزيز</h2><div class="sub">Ahmed TV ⭐ 1000 صورة تلوين</div></header>
-<div id="bar" style="display:none"><button class="btn" onclick="back()">⬅️ رجوع</button><b id="ttl" style="font-size:24px"></b></div>
+<header><img src="logo.png"><h1>🎨 لوّن مع أحمد</h1><h2>مرسم أحمد عبدالعزيز</h2><div class="sub">Ahmed TV ⭐ 1000 صورة تلوين</div></header>
+<div id="bar" style="display:none"><button class="btn" onclick="back()">⬅️ رجوع</button><b id="ttl" style="font-size:25px"></b></div>
 <div id="home" class="grid"></div><div id="pics" class="grid" style="display:none"></div>
-<div id="stage"><div id="wrap"><div id="art"></div><canvas id="cv" width="800" height="800"></canvas></div>
+<div id="stage"><div id="wrap"><div id="art"></div><canvas id="cv" width="800" height="800"></canvas><div id="lines"></div></div>
 <div id="tools"><div class="cols" id="cols"></div><div class="row">
-<button class="btn" onclick="mode='draw'">🖍️ لوّن بصابك</button><button class="btn" onclick="mode='fill'">🪣 دوس يملى</button>
+<button class="btn" id="bDraw" onclick="setMode('draw')">🖍️ لوّن بصابك</button><button class="btn on" id="bFill" onclick="setMode('fill')">🪣 دوس يملى</button>
 <button class="btn" onclick="brush='pen'">✏️ قلم</button><button class="btn" onclick="brush='big'">🖌️ فرشة</button><button class="btn" onclick="brush='spray'">💨 رشاش</button><button class="btn" onclick="brush='rainbow'">🌈 قوس قزح</button><button class="btn" onclick="brush='glitter'">✨ بيلمع</button>
-<button class="btn" onclick="brush='erase'">🧽 أستيكة</button><button class="btn" onclick="undo()">↩️ رجوع</button>
-<button class="btn" onclick="clearAll()">🗑️ امسح الكل</button><button class="btn" onclick="save()">💾 احفظ</button>
+<button class="btn" onclick="brush='erase'">🧽 أستيكة</button><button class="btn" onclick="undo()">↩️ رجوع</button><button class="btn" onclick="clearAll()">🗑️ امسح الكل</button><button class="btn" onclick="save()">💾 احفظ</button>
 </div></div></div>
 <script>
-const CATS=[['حيوانات','🦁','🦁🐘🦒🐵🐶🐱🐰🦊🐼🐸'],['عربيات','🚗','🚗🚕🚌🚓🚑🚒🚜🏎️🚲✈️'],['فواكه','🍎','🍎🍌🍇🍓🍊🍉🍍🥭🍒🍐'],['بحر','🐠','🐠🐙🦀🐢🐬🦈🐳🦑🐚⭐'],['طيور','🦜','🦜🦉🦆🐥🦅🦩🐧🦢🐓🦚'],['فضاء','🚀','🚀🌙⭐🪐👽🛸☀️🌍☄️🔭'],['أكل','🍰','🍰🍦🍩🍕🍔🍟🥞🍭🧁🍪'],['أشكال','⭐','⭐❤️🔺🟦🟢🔶💎🌸🎈👑'],['طبيعة','🌳','🌳🌻🌈☁️🌞🍄🌵🌴🍁❄️'],['لعب','🧸','🧸⚽🏀🎸🥁🪁🎲🧩🚂🎠']];
-const EX='☀️☁️⭐❤️🌸🎈🦋🌈';
-let mode='draw',brush='pen',color='#ff1744',hue=0,hist=[],drawing=false,last=null,welcomed=false;
-function voice(n){try{let a=new Audio('sounds/'+n+'.mp3');a.play()}catch(e){}}
-document.addEventListener('pointerdown',()=>{if(!welcomed){welcomed=true;voice('ahla')}},{once:false});
-function svg(cat,i){let e=[...CATS[cat][2]][i%10],x=[...EX][i%8],s=150+(i%5)*18,r=(i*37)%21-10;
-return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="400" fill="white"/><circle cx="${60+(i%4)*90}" cy="60" r="34" fill="white" stroke="black" stroke-width="5"/><text x="${45+(i%4)*90}" y="78" font-size="42" fill="white" stroke="black" stroke-width="1.5">${x}</text><text x="200" y="300" font-size="${s}" text-anchor="middle" transform="rotate(${r} 200 220)" fill="white" stroke="black" stroke-width="2.5" style="paint-order:stroke">${e}</text><path d="M20 365 Q110 335 200 365 T380 365" fill="none" stroke="black" stroke-width="5"/></svg>`}
+const CATS=[['حيوانات','🦁','#ff8a00,#ff2e63'],['عربيات','🚗','#00b0ff,#651fff'],['فواكه','🍎','#00c853,#aeea00'],['بحر','🐠','#00b8d4,#2962ff'],['طيور','🦜','#f500a5,#ff6d00'],['فضاء','🚀','#4527a0,#00b0ff'],['أكل','🍰','#ff4081,#ff9100'],['أشكال','⭐','#ffd600,#ff6d00'],['طبيعة','🌳','#00c853,#00bfa5'],['لعب','🧸','#7c4dff,#f500a5']];
+let mode='fill',brush='pen',color='#ff1744',hue=0,hist=[],drawing=false,last=null,welcomed=false,curSVG='';
+function voice(n){try{new Audio('sounds/'+n+'.mp3').play()}catch(e){}}
+document.addEventListener('pointerdown',()=>{if(!welcomed){welcomed=true;voice('ahla')}});
+// رسومات مناطق مقفولة قابلة للإملاء
+function R(d){return `<path class="reg" d="${d}" fill="#fffdf5" stroke="#111" stroke-width="6" stroke-linejoin="round"/>`}
+function C(cx,cy,r){return `<circle class="reg" cx="${cx}" cy="${cy}" r="${r}" fill="#fffdf5" stroke="#111" stroke-width="6"/>`}
+function E(cx,cy,rx,ry){return `<ellipse class="reg" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#fffdf5" stroke="#111" stroke-width="6"/>`}
+function main(cat,v){
+ const a=v%5;
+ if(cat==0)return C(200,205,105)+C(118,128,34)+C(282,128,34)+C(200,205,72)+E(200,245,38,28)+C(172,190,10)+C(228,190,10)+R(`M185 232 Q200 220 215 232 Q200 248 185 232Z`); // وش حيوان
+ if(cat==1)return R(`M55 260 L75 205 L140 200 L175 150 L265 150 L305 200 L345 210 L350 260Z`)+R(`M150 195 L182 162 L218 162 L218 195Z`)+R(`M228 195 L228 162 L258 162 L290 195Z`)+C(115,268,34)+C(292,268,34)+C(115,268,15)+C(292,268,15);
+ if(cat==2)return R(`M200 130 C150 95 85 140 95 220 C105 300 165 340 200 315 C235 340 295 300 305 220 C315 140 250 95 200 130Z`)+R(`M200 125 Q205 85 240 70 Q245 110 205 128Z`)+R(`M198 128 Q190 95 215 72 L228 78 Q210 105 210 128Z`);
+ if(cat==3)return R(`M70 215 Q160 120 275 165 L345 105 Q335 215 345 325 L275 265 Q160 310 70 215Z`)+C(145,200,13)+R(`M205 175 Q245 215 205 260 Q180 215 205 175Z`);
+ if(cat==4)return E(200,230,82,95)+C(200,135,52)+R(`M245 135 L300 152 L245 172Z`)+R(`M130 215 Q75 250 128 300 Q160 255 150 215Z`)+R(`M270 215 Q325 250 272 300 Q240 255 250 215Z`)+C(182,128,9)+C(218,128,9);
+ if(cat==5)return R(`M200 55 Q265 130 255 245 L145 245 Q135 130 200 55Z`)+C(200,155,36)+R(`M148 225 L95 305 L155 285Z`)+R(`M252 225 L305 305 L245 285Z`)+R(`M172 248 Q200 330 228 248 Q200 268 172 248Z`);
+ if(cat==6)return R(`M110 300 L290 300 L270 190 L130 190Z`)+R(`M130 190 Q165 150 200 190 Q235 150 270 190 L270 215 Q235 185 200 215 Q165 185 130 215Z`)+C(200,140,30)+R(`M200 112 Q215 85 240 80 Q235 108 205 118Z`);
+ if(cat==7)return R(`M200 70 L238 165 L340 172 L260 235 L288 335 L200 275 L112 335 L140 235 L60 172 L162 165Z`)+C(200,215,42);
+ if(cat==8)return R(`M185 340 L185 235 L215 235 L215 340Z`)+C(200,165,88)+C(135,205,52)+C(265,205,52)+C(165,140,14)+C(240,180,14)+C(205,215,14);
+ return C(200,150,62)+C(145,100,30)+C(255,100,30)+E(200,270,78,70)+E(200,285,42,42)+C(178,145,9)+C(222,145,9)+E(200,172,20,14);
+}
+function svg(cat,i){
+ let sun=C(58+(i%3)*28,62,34),cloud=R(`M${250+(i%4)*18} 78 a30 24 0 1 1 28-24 a36 28 0 1 1 34 24Z`),hill=R(`M0 400 L0 345 Q110 ${315+(i%4)*10} 210 350 T400 340 L400 400Z`);
+ let extra=i%3==0?R(`M52 150 l10 24 26 3 -19 17 6 26 -23-14 -23 14 6-26 -19-17 26-3Z`):i%3==1?R(`M340 150 c-22-28-62 2-34 30 l34 30 34-30 c28-28-12-58-34-30Z`):C(345,165,24);
+ let flip=i%2?'transform="translate(400,0) scale(-1,1)"':'';
+ return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><rect class="reg" width="400" height="400" fill="#fffdf5"/>${sun}${cloud}${hill}<g ${flip}>${main(cat,i)}</g>${extra}</svg>`;
+}
 const home=document.getElementById('home'),pics=document.getElementById('pics');
-CATS.forEach((c,i)=>{let d=document.createElement('div');d.className='card';d.innerHTML=`<div class="e">${c[1]}</div>${c[0]}<small>100 صورة</small>`;d.onclick=()=>openCat(i);home.appendChild(d)});
+CATS.forEach((c,i)=>{let d=document.createElement('div');d.className='card';d.style.background=`linear-gradient(145deg,${c[2]})`;d.innerHTML=`<div class="e">${c[1]}</div>${c[0]}<small>100 صورة</small>`;d.onclick=()=>openCat(i);home.appendChild(d)});
 function show(id){['home','pics','stage'].forEach(x=>document.getElementById(x).style.display=x==id?(id=='stage'?'block':'grid'):'none');document.getElementById('bar').style.display=id=='home'?'none':'flex'}
 function openCat(i){document.getElementById('ttl').textContent=CATS[i][1]+' '+CATS[i][0];pics.innerHTML='';for(let j=0;j<100;j++){let d=document.createElement('div');d.className='pic';d.innerHTML=svg(i,j);d.onclick=()=>openPic(i,j);pics.appendChild(d)}show('pics');scrollTo(0,0)}
-function back(){if(document.getElementById('stage').style.display=='block')show('pics');else show('home')}
+function back(){show(document.getElementById('stage').style.display=='block'?'pics':'home')}
 const cv=document.getElementById('cv'),ctx=cv.getContext('2d');ctx.lineCap=ctx.lineJoin='round';
-function openPic(i,j){document.getElementById('art').innerHTML=svg(i,j);ctx.clearRect(0,0,800,800);hist=[];show('stage');scrollTo(0,0)}
-const COLS=['#ff1744','#ff6d00','#ffea00','#00c853','#00b0ff','#651fff','#f500a5','#795548','#000000','#ffffff','#ff8a80','#69f0ae','#40c4ff','#b388ff','#ffd180','#a7ffeb'];
+function openPic(i,j){curSVG=svg(i,j);document.getElementById('art').innerHTML=curSVG;
+ document.getElementById('lines').innerHTML=curSVG.replaceAll('fill="#fffdf5"','fill="none"');
+ document.querySelectorAll('#art .reg').forEach(p=>p.addEventListener('pointerdown',()=>{if(mode=='fill'){p.setAttribute('fill',color);voice('sah')}}));
+ ctx.clearRect(0,0,800,800);hist=[];setMode('fill');show('stage');scrollTo(0,0)}
+function setMode(m){mode=m;cv.style.pointerEvents=m=='draw'?'auto':'none';document.getElementById('bDraw').classList.toggle('on',m=='draw');document.getElementById('bFill').classList.toggle('on',m=='fill')}
+const COLS=['#ff1744','#ff6d00','#ffea00','#00c853','#00b0ff','#651fff','#f500a5','#795548','#212121','#ff8a80','#69f0ae','#40c4ff','#b388ff','#ffd180','#64ffda','#ff80ab'];
 COLS.forEach((c,i)=>{let d=document.createElement('div');d.className='c'+(i==0?' on':'');d.style.background=c;d.onclick=()=>{color=c;document.querySelectorAll('.c').forEach(x=>x.classList.remove('on'));d.classList.add('on')};document.getElementById('cols').appendChild(d)});
 function pos(e){let r=cv.getBoundingClientRect();return[(e.clientX-r.left)*800/r.width,(e.clientY-r.top)*800/r.height]}
 function snap(){hist.push(cv.toDataURL());if(hist.length>25)hist.shift()}
 function undo(){let h=hist.pop();if(!h)return;let im=new Image();im.onload=()=>{ctx.clearRect(0,0,800,800);ctx.drawImage(im,0,0)};im.src=h}
-function clearAll(){snap();ctx.clearRect(0,0,800,800);voice('ghalat')}
-cv.addEventListener('pointerdown',e=>{snap();let[x,y]=pos(e);last=[x,y];drawing=true;
-if(mode=='fill'){ctx.globalCompositeOperation='source-over';ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,120,0,7);ctx.fill();voice('sah');drawing=false}});
-cv.addEventListener('pointermove',e=>{if(!drawing||mode!='draw')return;let[x,y]=pos(e);
-ctx.globalCompositeOperation=brush=='erase'?'destination-out':'source-over';
-ctx.strokeStyle=brush=='rainbow'?`hsl(${hue=(hue+4)%360},100%,50%)`:color;
-ctx.lineWidth=brush=='big'||brush=='erase'?42:brush=='spray'?4:14;
+function clearAll(){snap();ctx.clearRect(0,0,800,800);document.querySelectorAll('#art .reg').forEach(p=>p.setAttribute('fill','#fffdf5'));voice('ghalat')}
+cv.addEventListener('pointerdown',e=>{snap();last=pos(e);drawing=true});
+cv.addEventListener('pointermove',e=>{if(!drawing)return;let[x,y]=pos(e);ctx.globalCompositeOperation=brush=='erase'?'destination-out':'source-over';ctx.strokeStyle=brush=='rainbow'?`hsl(${hue=(hue+4)%360},100%,50%)`:color;ctx.lineWidth=brush=='big'||brush=='erase'?42:14;
 if(brush=='spray'||brush=='glitter'){for(let k=0;k<24;k++){ctx.fillStyle=brush=='glitter'?`hsl(${Math.random()*360},100%,60%)`:color;ctx.fillRect(x+(Math.random()-.5)*70,y+(Math.random()-.5)*70,5,5)}}
 else{ctx.beginPath();ctx.moveTo(last[0],last[1]);ctx.lineTo(x,y);ctx.stroke()}last=[x,y]});
 addEventListener('pointerup',()=>drawing=false);
-function save(){let out=document.createElement('canvas');out.width=out.height=800;let o=out.getContext('2d');o.fillStyle='#fff';o.fillRect(0,0,800,800);
-let im=new Image();im.onload=()=>{o.drawImage(im,0,0,800,800);o.drawImage(cv,0,0);o.font='900 34px Arial';o.fillStyle='#7b1fa2';o.textAlign='center';o.fillText('لوّن مع أحمد - مرسم أحمد عبدالعزيز',400,765);
+function save(){let s=document.querySelector('#art svg').cloneNode(true);s.setAttribute('width',800);s.setAttribute('height',800);
+let im=new Image();im.onload=()=>{let out=document.createElement('canvas');out.width=out.height=800;let o=out.getContext('2d');o.drawImage(im,0,0,800,800);o.drawImage(cv,0,0);o.font='900 32px Arial';o.fillStyle='#6a00c9';o.textAlign='center';o.fillText('لوّن مع أحمد - مرسم أحمد عبدالعزيز',400,770);
 let a=document.createElement('a');a.download='lawwen-maa-ahmed.png';a.href=out.toDataURL();a.click();voice('sah')};
-im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(document.getElementById('art').innerHTML)}
+im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(s))}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
